@@ -105,7 +105,7 @@
     </div>
     <div class="results" id="results">
       <h2>Lesson complete — লেসন শেষ</h2>
-      <p id="resultMsg">দারুণ করেছেন! নিচে আপনার ফলাফল দেখুন।</p>
+      <p id="resultMsg">দারুণ করেছেন। নিচে আপনার ফলাফল দেখুন।</p>
       <div class="results-grid">
         <div class="rbox"><b id="rWpm">0</b><small>WPM</small></div>
         <div class="rbox"><b id="rAcc">0%</b><small>Accuracy</small></div>
@@ -198,8 +198,8 @@ function finish(stats, secs){
   document.getElementById('rTime').textContent=secs+'s';
   document.getElementById('rChars').textContent=LESSONS[current].text.length;
   var tip='';
-  if(stats.acc>=95) tip='অসাধারণ নির্ভুলতা! পরের লেসনে যান, গতি আরও বাড়বে।';
-  else if(stats.acc>=85) tip='ভালো হয়েছে! ভুল অক্ষরগুলো খেয়াল করে আবার চেষ্টা করুন।';
+  if(stats.acc>=95) tip='অসাধারণ নির্ভুলতা। পরের লেসনে যান, গতি আরও বাড়বে।';
+  else if(stats.acc>=85) tip='ভালো হয়েছে। ভুল অক্ষরগুলো খেয়াল করে আবার চেষ্টা করুন।';
   else tip='ধীরে ধীরে টাইপ করুন — আগে নির্ভুলতা, তারপর গতি আসবে নিজে নিজেই।';
   document.getElementById('resultTip').textContent=tip;
   document.getElementById('results').classList.add('show');
